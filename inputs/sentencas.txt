@@ -1,0 +1,5 @@
+Perguntas de teste para o Assistente de Álgebra (Coleção FME):
+
+1. "O que é uma matriz e quais são os seus elementos?"
+2. "Qual é a definição de espaço vetorial?"
+3. "Como podemos calcular o determinante de uma matriz de ordem 3?"
